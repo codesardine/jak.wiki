@@ -24,3 +24,11 @@ jak http://Address
 debug mode --> jak -d  myAppRoot
 help       --> jak -h
 ```
+## Directory(folder) Structure
+
+    --- myAppRoot
+        -- index.html (note: wen you point to a path without a server it looks for this file)
+        -- app.json
+        -- window.css
+
+If you using a server your server will define witch file is the index file ex: index.php
