@@ -29,7 +29,7 @@ help       --> jak -h
     --- myAppRoot
         -- index.html (note: wen you point to a path without a server it looks for this file)
         -- app.json
-        -- window.css   
+        -- window.css (note: this file is only needed if you wish to style the window)
 
 If you are using a server your server will define witch file is the index file ex: index.php
 
