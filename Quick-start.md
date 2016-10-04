@@ -24,6 +24,8 @@ jak http://Address
 debug mode --> jak -d  myAppRoot
 help       --> jak -h
 ```
+Wen you specify a URL and are not in debug mode your url will be forced to use SSL!
+
 ## Directory(folder) Structure
 
     --- myAppRoot
