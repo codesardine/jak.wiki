@@ -29,6 +29,8 @@ help       --> jak -h
     --- myAppRoot
         -- index.html (note: wen you point to a path without a server it looks for this file)
         -- app.json
-        -- window.css
+        -- window.css   
 
-If you using a server your server will define witch file is the index file ex: index.php
+If you are using a server your server will define witch file is the index file ex: index.php
+
+window.css -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
