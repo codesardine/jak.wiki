@@ -31,6 +31,6 @@ help       --> jak -h
         -- app.json
         -- window.css (note: this file is only needed if you wish to style the window)
 
-If you are using a server your server will define witch file is the index file ex: index.php
+note: If you are using a server your server will define witch file is the index file ex: index.php
 
 window.css -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
