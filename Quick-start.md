@@ -24,7 +24,8 @@ jak http://Address
 debug mode --> jak -d  myAppRoot
 help       --> jak -h
 ```
-Wen you specify a URL and are not in debug mode your url will be forced to use SSL!
+* By default JAK will cache your application, unless you run it in debug mode.
+* Wen you specify a URL and your app is not in debug mode your url will be forced to use SSL, this is used for production applications!
 
 ## Directory ( folder ) Structure
 
