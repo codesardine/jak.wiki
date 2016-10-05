@@ -11,3 +11,5 @@ You only need a application manifest file to distribute your application.
 ### Defaults
 * Debug mode will be active allowing you to use Webkit Webinspector!
 * window size will be 800 x 600
+
+## Dock and transparent windows are a experimental feature!
