@@ -1,5 +1,5 @@
 ## Instalation
-1 - Install Pygi 3.20 from your Linux distro repository.
+1 - Install Pygi 3.20 min, from your Linux distro repository.
 
 using pip
 ```
