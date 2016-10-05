@@ -1,6 +1,6 @@
-#### Every app package should contain a manifest file named app.json, it will tell JAK your app name, version, window size, and how the browser behaves.
+#### Every app package should contain a manifest file named app.json, it will tell JAK your app name, version, window size, author, telling the browser how to behave and display that information for the user.
    
-   app.json should be in json format!
+   app.json should be in json format! 
 ```
  {
   "app": {
@@ -33,32 +33,45 @@
   }
 }
 ```
-#### Required Fields
+### Required Fields
 
-Each manifest file must provide all the following fields in its package descriptor file:
+Each manifest file must provide all the following fields in its app.json descriptor file:
 
-#### Manifest Options
-* hint_type:   you got 3 options. ( type string )
+### Manifest Options
 
-      * dock can be used to create panels or widgets. 
-      * desktop will spawn a fullscreen undecorated window that will stay below all windows.
-      * leave blank for a normal application window.
+#### hint_type:   
+  * you got 3 options:
     
-    * icon: path to your icon file ( type string )
+    * ( type string )
+    * dock can be used to create panels or widgets. 
+    * desktop will spawn a fullscreen undecorated window that will stay below all windows.
+    * leave blank for a normal application window.
+    
+#### icon:
+  * ( type string )
+  * path to your icon file 
 
-    * width, height: desired window width, height ( type int )
+#### width, height:
+  * ( type int )
+  * desired window width, height 
 
-    * fullscreen: will override width, height ( type string )
-      * leave blank and above sizes will be used or type "yes" 
+#### fullscreen: 
+  * ( type string )
+  * will override width, height 
+  * leave blank and above sizes will be used or type "yes" 
 
-    * resizable: ( type string )
-      * leave blank or type "no"
+#### resizable:
+  * ( type string )
+  * leave blank or type "no"
 
-    * decorated: ( type string )
-      * leave blank for decorations or type "no"
+#### decorated:
+  * ( type string )
+  * leave blank for decorations or type "no"
 
-    * transparent: ( type string )
-      * leave blank for normal or type "yes" 
+#### transparent:
+  * ( type string )
+  * leave blank for normal or type "yes" 
  
-    * debug ( type string )
-      * leave blank or type "yes", you can also use (-d option in the command line).
+#### debug
+  * ( type string )
+  * leave blank or type "yes", you can also use (-d option in the command line).
