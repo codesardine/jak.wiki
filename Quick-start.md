@@ -29,9 +29,9 @@ Wen you specify a URL and are not in debug mode your url will be forced to use S
 ## Directory(folder) Structure
 
     --- myAppRoot
-        -- index.html (note: wen you point to a path without a server it looks for this file)
-        -- app.json
-        -- window.css (note: this file is only needed if you wish to style the window)
+     |--- index.html (note: wen you point to a path without a server it looks for this file)
+     |--- app.json
+     |--- window.css (note: this file is only needed if you wish to style the window)
 
 note: If you are using a server your server will define witch file is the index file ex: index.php
 
