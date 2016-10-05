@@ -26,7 +26,7 @@ help       --> jak -h
 ```
 Wen you specify a URL and are not in debug mode your url will be forced to use SSL!
 
-## Directory(folder) Structure
+## Directory ( folder ) Structure
 
     --- myAppRoot
      |--- index.html (note: wen you point to a path without a server it looks for this file)
