@@ -1,7 +1,7 @@
 ## Instalation
-1 - Install Pygi 3.20 min, from your Linux distro repository.
+1 - Install Pygi 3.20 min, from your Linux distro repository, software center.
 
-using pip
+easy way, using pip
 ```
 sudo pip install jak
 ```
@@ -9,8 +9,19 @@ using Git
 ```
 git clone https://github.com/vmnlopes/Jade-Application-Kit.git
 cd ./Jade-Application-Kit
-chmod +x ./jak
 ```
+If working from the cloned directory do,
+```
+chmod +x ./bin/jak
+```
+and copy it to main folder ./Jade-Application-Kit.
+
+or instead do,
+```
+python /path/to/Jade-Application-Kit/setup.py install
+```
+to install in your system.
+
 ## Usage
 
 Wen pointing to a folder JAK will look for index.html in your application root.
@@ -27,7 +38,7 @@ help       --> jak -h
 * By default JAK will cache your application, unless you run it in debug mode.
 * Wen you specify a URL and your app is not in debug mode your url will be forced to use SSL, this is used for production applications!
 
-## Directory ( folder ) Structure
+## Application directory/folder, Structure
 
     --- myAppRoot
      |--- index.html (note: wen you point to a path without a server it looks for this file)
