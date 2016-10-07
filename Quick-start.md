@@ -3,7 +3,7 @@
 
 easy way, using pip
 ```
-sudo pip install Jade-Application-Kit
+sudo pip install jade-application-kit
 ```
 using Git
 ```
