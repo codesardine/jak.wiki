@@ -6,8 +6,8 @@
   
  * Does this comes with a server?
   
-  * NO, you dont need a server to build a HTML5, Javascript, CSS3 Application.
-  * But if you require one, you can use any server you like or even build your own!
+  * NO, you dont need a server to build a simple application.
+  * But if you require one, you can use any server you like!
   
  * Do i need to know Python?
   
@@ -15,8 +15,9 @@
  
  * Is this cross platform?
  
-  THIS WAS NOT TESTED OR IS OFFICIALY SUPPORTED FOR NOW!
-  * There are packages for your Linux distro, for Windows head to [Pygi website](https://wiki.gnome.org/action/show/Projects/PyGObject) and MacOx i tink you have to compile it, instructions [here](https://wiki.gnome.org/action/show/Projects/GTK+/OSX/Building) and [here](https://wiki.gnome.org/Projects/GTK+/OSX/Python).
+  THIS WAS NOT TESTED OR IS OFFICIALY SUPPORTED!
+
+  * There are packages pre build for most Linux distros, for Windows head to [Pygi website](https://wiki.gnome.org/action/show/Projects/PyGObject) and MacOx i tink you have to compile it, instructions [here](https://wiki.gnome.org/action/show/Projects/GTK+/OSX/Building) and [here](https://wiki.gnome.org/Projects/GTK+/OSX/Python).
 
  * Does it work with PyPy
  
