@@ -7,7 +7,7 @@ sudo pip install jade-application-kit
 ```
 using Git
 ```
-git clone https://github.com/codepenguim/Jade-Application-Kit.git
+git clone https://github.com/codeimbecile/Jade-Application-Kit.git
 cd ./Jade-Application-Kit
 ```
 If working from the cloned directory do,
