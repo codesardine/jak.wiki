@@ -44,6 +44,7 @@ help       --> jak -h
      |--- index.html (note: wen you point to a path without a server it looks for this file)
      |--- app.json
      |--- window.css (note: this file is only needed if you wish to style the window)
+     |--- app.js     (your javascript goes here)
 
 note: If you are using a server your server will define witch file is the index file ex: index.php
 
