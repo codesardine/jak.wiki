@@ -41,12 +41,12 @@ help       --> jak -h
 ## Application directory/folder, Structure
 
     --- myAppRoot
-     |--- index.html (note: when you point to a path it looks for this file)
-     |--- app.json
-     |--- window.css (note: your css goes here)
-     |--- app.js     (note: your javascript goes here)
+     |--- index.html  note: when you point to a path it looks for this file.
+     |--- app.json    note: your app options go here.
+     |--- window.css  note: your css goes here.
+     |--- app.js      note: your javascript goes here.
 
-app.js and window.css are optional.
+app.js and window.css are o)ptional.
 
 note: If you are using a server your server will define witch file is the index file ex: index.php
 
