@@ -24,7 +24,7 @@ to install in your system.
 
 ## Usage
 
-Wen pointing to a folder JAK will look for index.html in your application root.
+Wen pointing to a folder you will need index.html or app.js in your application root.
 ```
 jak /path/to/application/directory
 ```
@@ -42,11 +42,12 @@ help       --> jak -h
 
     --- myAppRoot
      |--- index.html  note: when you point to a path it looks for this file.
-     |--- app.json    note: your app options go here.
      |--- window.css  note: your css goes here.
+     |--- app.json    note: your app options go here.
      |--- app.js      note: your javascript goes here.
+     |--- app.sh      note: any shell stuff that needs to be done before your app runs goes here.
 
-app.js and window.css are o)ptional.
+all the files are optional, except index.html and app.js you need of them.
 
 note: If you are using a server your server will define witch file is the index file ex: index.php
 
