@@ -43,9 +43,9 @@ help       --> jak -h
     --- myAppRoot
      |--- index.html  note: when you point to a path it looks for this file.
      |--- window.css  note: your css goes here.
-     |--- app.json    note: your app options go here.
+     |--- appplication-settings.json    note: your app options go here.
      |--- app.js      note: your javascript goes here.
-     |--- app.sh      note: any shell stuff that needs to be done before your app runs goes here.
+     |--- startup.sh      note: any shell stuff that needs to be done before your app runs goes here.
 
 all the files are optional, except index.html and app.js you need of them.
 
