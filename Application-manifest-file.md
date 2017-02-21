@@ -1,6 +1,6 @@
 #### Every app package should contain a manifest file named app.json, it will tell JAK your app name, version, window size, author, and tell the browser how to behave and display that information for the user.
    
-   app.json is in json format! 
+   application-settings.json is in json format! 
 ```
  {
   "app": {
