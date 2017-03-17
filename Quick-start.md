@@ -33,7 +33,6 @@ jak http://Address
 ```
 ```
 debug mode --> jak -d  myAppRoot
-help       --> jak -h
 ```
 * By default JAK will cache your application, unless you run it in debug mode.
 * Wen you specify a URL and your app is not in debug mode your url will be forced to use SSL, this is used for production applications!
@@ -42,13 +41,7 @@ help       --> jak -h
 
     --- myAppRoot
      |--- index.html  note: when you point to a path it looks for this file.
-     |--- window.css  note: your css goes here.
+     |--- window.css  note: your gtk window css goes here.
      |--- appplication-settings.json    note: your app options go here.
-     |--- app.js      note: your javascript goes here.
-     |--- startup.sh      note: any shell stuff that needs to be done before your app runs goes here.
-
-all the files are optional, except index.html and app.js you need of them.
-
-note: If you are using a server your server will define witch file is the index file ex: index.php
-
+     
 window.css, used to style your app window -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
