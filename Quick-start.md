@@ -1,5 +1,6 @@
 ## Installation
 1 - Install Pygi 3.20 or above from your Linux distro repository
+
 Using pip
 ```
 sudo pip install jade-application-kit
