@@ -1,4 +1,4 @@
-#### Every app package should contain a manifest file named app.json, it will tell JAK your app name, version, window size, author, and tell the browser how to behave and display that information for the user.
+#### Every application package should contain a manifest file named application-settings.json, it will tell JAK (Jade Application Kit) your application name, version, window size, author, and tell the browser how to behave and display that information for the user.
    
    application-settings.json is in json format! 
 ```
@@ -34,19 +34,19 @@
 ```
 ### Required Fields
 
-The manifest file must provide all the following fields in its application.json descriptor file, all the fields are string type:
+The manifest file must provide all the following fields in its application-settings.json descriptor file, all the fields are string type:
 
-### Manifest Options
+### Manifest File Options
 
 #### hint_type:   
   * you have 3 options:
     
-    * dock can be used to create panels or widgets. 
-    * desktop will spawn a fullscreen undecorated window that will stay below all windows.
-    * leave blank for a normal application window.
+    * The keyword 'dock' can be used to create panels or widgets. 
+    * The keyword 'desktop' will spawn a fullscreen undecorated window that will stay below all windows.
+    * No keyword is needed for a normal application window.
     
-#### width, height:
-   * desired window width, height 
+#### width and height:
+   * desired window width and height dimensions
 
 #### fullscreen: 
   * will override width, height 
