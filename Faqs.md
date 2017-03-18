@@ -1,25 +1,21 @@
 ## Faqs
  
- * Wy was this build we already have software that does that?
+ * Why was this built when there is already software that does the same?
  
-  * Other available software did not fullfill my needs. This was build out of my desire of learning python, since i love the syntax and i am building some applications with python and HTML and got fed up off building webviews over and over!
+  * Other available software did not fulfill my needs. I built Jade Application Kit out of my desire for learning python. I love the syntax, so I am building some applications in python with HTML frontends but I got fed up of building webviews from scratch over and over again!
   
- * Does this comes with a server?
+ * Does this come with a server?
   
-  * NO, you dont need a server to build a simple application.
-  * But if you require one, you can use any server you like!
+  * No it does not come with its own server, Jade Application Kit can be used serverless or with your own server.
   
  * Do i need to know Python?
   
-  * NO!
+  * No you do not need to know Python as you can use JavaScript instead
  
  * Is this cross platform?
  
-  THIS WAS NOT TESTED OR IS OFFICIALY SUPPORTED!
+  * Jade Application Kit has been made for Linux only at this point, as it has not been tested on other platforms yet
 
-  * There are packages pre build for most Linux distros, for Windows head to [Pygi website](https://wiki.gnome.org/action/show/Projects/PyGObject) and MacOx i tink you have to compile it, instructions [here](https://wiki.gnome.org/action/show/Projects/GTK+/OSX/Building) and [here](https://wiki.gnome.org/Projects/GTK+/OSX/Python).
-
- * Does it work with PyPy
+ * Does it work with PyPy?
  
-  * Perhaps! there is a version of PyGobject for PyPy, but that was not tested.
-  
+  * Jade Application Kit has not yet been tested with PyPy
