@@ -1,26 +1,24 @@
-## Instalation
-1 - Install Pygi 3.20 min, from your Linux distro repository, software center.
-
-easy way, using pip
+## Installation
+1 - Install Pygi 3.20 or above from your Linux distro repository
+Using pip
 ```
 sudo pip install jade-application-kit
 ```
-using Git
+Using Git
 ```
 git clone https://github.com/codesardine/Jade-Application-Kit.git
 cd ./Jade-Application-Kit
 ```
-If working from the cloned directory do,
+If working from the cloned directory type:
 ```
 chmod +x ./bin/jak
 ```
 and copy it to main folder ./Jade-Application-Kit.
 
-or instead do,
+or instead type:
 ```
 python /path/to/Jade-Application-Kit/setup.py install
 ```
-to install in your system.
 
 ## Usage
 
@@ -34,8 +32,8 @@ jak http://Address
 ```
 debug mode --> jak -d  myAppRoot
 ```
-* By default JAK will cache your application, unless you run it in debug mode.
-* Wen you specify a URL and your app is not in debug mode your url will be forced to use SSL, this is used for production applications!
+* By default Jade Appliaction Kit will cache your application, unless you run it in debug mode.
+* When you specify a URL and your application is not in debug mode your URL will be forced to use SSL, this is used for production applications.
 
 ## Application directory/folder, Structure
 
@@ -44,4 +42,4 @@ debug mode --> jak -d  myAppRoot
      |--- window.css  note: your gtk window css goes here.
      |--- appplication-settings.json    note: your app options go here.
      
-window.css, used to style your app window -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
+window.css, used to style your application window -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
