@@ -1,6 +1,6 @@
 Create a file myapp.py drop in the code below.
 
- Jade application kit will look for all needed adicional files in the directory were myapp.py resides. 
+ Jade application kit will look for all needed additional files in the directory were myapp.py resides. 
 
 Example:
 ```
