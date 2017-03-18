@@ -14,7 +14,7 @@
  
  * Is this cross platform?
  
-   Jade Application Kit has been made for Linux only at this point, as it has not been tested on other platforms 
+   Jade Application Kit has been made for Linux only and has not been tested on other platforms 
 
  * Does it work with PyPy?
  
