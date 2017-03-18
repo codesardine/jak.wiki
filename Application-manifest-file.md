@@ -49,17 +49,17 @@ The manifest file must provide all the following fields in its application-setti
    * desired window width and height dimensions
 
 #### fullscreen: 
-  * will override width, height 
-  * leave blank and above sizes will be used or type "yes" 
+  * Type 'yes' for fullscreen window which will override width and height 
+  * Default value is not full screen when left blank, specified sizes in width and height will be used 
 
 #### resizable:
-  * leave blank or type "no"
+  * If left blank the default value 'yes' will be used or alternatively type 'no' for a fixed size window
 
 #### decorated:
- * leave blank for decorations or type "no"
+ * If left blank the default value will be 'yes' and show window decorations or alternatively type 'no' to remove window decorations
 
 #### transparent:
-  * leave blank for normal or type "yes" 
+  * The default value when left blank will show a solid background, type 'yes' for a transparent window
  
 #### debug
-  * leave blank or type "yes", you can also use (-d option in the command line).
+  * The default value when left blank will be production mode, type 'yes' for debug mode. Alternatively you can use '-d' in the command line for debug mode.
