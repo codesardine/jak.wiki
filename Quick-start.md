@@ -22,7 +22,7 @@ python /path/to/Jade-Application-Kit/setup.py install
 
 ## Usage
 
-Wen pointing to a folder you will need index.html or app.js in your application root.
+When pointing to a folder you will need index.html or app.js in your application root.
 ```
 jak /path/to/application/directory
 ```
