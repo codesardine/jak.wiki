@@ -4,6 +4,8 @@
 Using Pip
 ```
 sudo pip install jade-application-kit
+or
+sudo pip3 install jade-application-kit
 ```
 Using Git
 ```
