@@ -2,7 +2,6 @@
 
 This is a work in progress. So, if something is missing or not well explained, please feel free to open a documentation issue.
 
-### Defaults
-* Debug mode will be active allowing you to use Webkit Webinspector!
+### Templates are available
 
-## Dock and transparent windows are a experimental feature!
+https://github.com/codesardine/Jade-Application-Kit/tree/master/templates
