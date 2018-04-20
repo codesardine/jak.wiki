@@ -35,7 +35,7 @@ jak http://Address
 ```
 debug mode --> jak -d  myAppRoot
 ```
-* By default Jade Appliaction Kit will cache your application, unless you run it in debug mode.
+* By default, wihtout settings.json, JAK uses local cache.
 * When you specify a URL and your application is not in debug mode your URL will be forced to use SSL, this is used for production applications.
 
 ## Application directory/folder, Structure
@@ -43,6 +43,6 @@ debug mode --> jak -d  myAppRoot
     --- myAppRoot
      |--- index.html  note: when you point to a path it looks for this file.
      |--- window.css  note: your gtk window css goes here.
-     |--- appplication-settings.json    note: your app options go here.
+     |--- settings.json note: your app options go here.
      
 window.css, used to style your application window -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
