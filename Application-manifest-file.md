@@ -1,45 +1,33 @@
-#### Every application package should contain a manifest file named application-settings.json, it will tell JAK (Jade Application Kit) your application name, version, window size, author, and tell the browser how to behave and display that information for the user.
+#### Every application should contain a manifest file named settings.json.
    
-   application-settings.json is in json format! 
+   settings.json is in json format! 
 ```
-{
-    "application": {
-
-        "name": "Appication Name",
-        "description": "My description",
-        "version": "0.1",
-        "author": "My Name",
-        "url": "application url",
-        "license": "My licence",
-        "_comment": "comments and uneeded values can be removed all values are of type string"
+    "app": {
+        "name": "Application name",
+        "description": "Application description",
+        "version": "v0.2.3",
+        "author": "your name",
+        "url": "your Application url",
+        "license": "your license"
     },
-
     "window": {
-        "hint_type": "",
-        "hint_type_comment": "default desktop, options = dock or dialog or tooltip or notification",
-        "width": "1024",
-        "height": "768",
-        "fullscreen": "",
-        "fullscreen_comment": "default yes",
-        "resizable": "",
-        "resizable_comment": "default yes",
-        "decorated": "",
-        "decorated_comment": "default yes",
-        "transparent": "",
-        "transparent_comment": "default no",
-        "window_icon": "/path/to/icon/icon.png"
+   "hint_type" : "leave empty for a standard window",
+        "width": 1024,
+        "height": 768,
+        "full_screen": true,
+        "resizable": true,
+        "decorated": false,
+        "transparent": false,
+        "icon": "/logo.svg"
     },
-
     "webkit": {
-
-        "debug": "",
-        "debug_comment": "default no",
-        "cache": "online",
-        "cache_comment": "default no cache, options = local or online",
-        "user_agent": "",
-        "user_agent_comment": "default engine default"
+        "debug": true,
+        "cache": "local",
+        "context_menu": true,
+        "user_agent": "your user agent",
+        "same_frame": ""
     }
-}
+}	
 ```
 ### Required Fields
 
@@ -48,27 +36,43 @@ The manifest file must provide all the following fields in its application-setti
 ### Manifest File Options
 
 #### hint_type:   
-  * you have 3 options:
+  * 11 options:
+  * type string lowcase
     
-    * The keyword 'dock' can be used to create panels or widgets. 
+    * The keyword 'dock' can be used to create panels or widgets that will stay on top of any other window. 
     * The keyword 'desktop' will spawn a fullscreen undecorated window that will stay below all windows.
-    * No keyword is needed for a normal application window.
+    * No keyword is needed for a default decorated window.
+    * More info - https://lazka.github.io/pgi-docs/#Gdk-3.0/enums.html#Gdk.WindowTypeHint
     
 #### width and height:
-   * desired window width and height dimensions
+   * type integer
+   * desired window width and height dimensions, will be ignored if fullscreen is true.
 
 #### fullscreen: 
-  * Type 'yes' for fullscreen window which will override width and height 
-  * Default value is not full screen when left blank, specified sizes in width and height will be used 
+  * type boolean
+  * fullscreen window which will override specified width and height 
 
 #### resizable:
   * If left blank the default value 'yes' will be used or alternatively type 'no' for a fixed size window
 
 #### decorated:
- * If left blank the default value will be 'yes' and show window decorations or alternatively type 'no' to remove window decorations
+ * type boolean
+ * activate or remove window decorations
 
 #### transparent:
-  * The default value when left blank will show a solid background, type 'yes' for a transparent window
+  * type boolean 
+  * transparent window background, not working
  
 #### debug
-  * The default value when left blank will be production mode, type 'yes' for debug mode. Alternatively you can use '-d' in the command line for debug mode.
+  * type boolean
+  * Alternatively you can use 'jak -d' in the command line for debug mode.
+
+#### cache
+  * type string
+  * 3 options:
+  * Leave empty to disable the cache completely, which substantially reduces memory usage. Useful for applications that only access a single local file, with no navigation to other pages, no remote resources will be cached.
+
+  * local - A cache model optimized for viewing a series of local files -- for example, a documentation viewer or a website designer. WebKit will cache a moderate number of resources.
+
+  * online - Improve document load speed substantially by caching a very large number of resources and previously viewed content.
+ Cookies, DNS prefetch and offline web application cache will also be activated.
