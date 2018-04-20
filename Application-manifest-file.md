@@ -69,6 +69,7 @@ The manifest file must provide all the following fields in its application-setti
 
 #### cache
   * type string
+  * without settings.json default will be local.
   * 3 options:
   * Leave empty to disable the cache completely, which substantially reduces memory usage. Useful for applications that only access a single local file, with no navigation to other pages, no remote resources will be cached.
 
