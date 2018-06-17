@@ -31,7 +31,7 @@
 ```
 ### Required Fields
 
-The manifest file must provide all the following fields in its application-settings.json descriptor file, all the fields are string type:
+The manifest file must provide all the following fields in its settings.json descriptor file, all the fields are string type:
 
 ### Manifest File Options
 
