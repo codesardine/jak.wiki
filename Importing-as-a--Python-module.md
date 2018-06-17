@@ -6,11 +6,7 @@ Example:
 ```
 #!/usr/bin/env python3
 # coding: utf-8
-try:
-    from j.AK import Api, AppWindow
-
-except Exception as err:
-    print("Ops something went wrong: " + str(err))
+from j.AK import Api, AppWindow
 
 from gi.repository import Gtk, WebKit2
 
