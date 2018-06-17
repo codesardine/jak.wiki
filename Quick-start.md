@@ -3,8 +3,6 @@
 
 Using Pip
 ```
-sudo pip install jade-application-kit
-or
 sudo pip3 install jade-application-kit
 ```
 Using Git
@@ -41,8 +39,8 @@ debug mode --> jak -d  myAppRoot
 ## Application directory/folder, Structure
 
     --- myAppRoot
-     |--- index.html  note: when you point to a path it looks for this file.
-     |--- window.css  note: your gtk window css goes here.
+     |--- index.html    note: when you point to a path it looks for this file.
+     |--- window.css    note: your gtk window css goes here.
      |--- settings.json note: your app options go here.
      
 window.css, used to style your application window -->  How to ( [Styling GTK windows with CSS](https://developer.gnome.org/gtk3/stable/chap-css-overview.html) )
