@@ -4,4 +4,4 @@ This is a work in progress. So, if something is missing or not well explained, p
 
 ### Templates are available
 
-https://github.com/codesardine/Jade-Application-Kit/tree/master/templates
+JAK v1.3.5 only, this is deprecated for v2.0
